@@ -1,0 +1,9 @@
+<div class="<%= child ? 'ml-8 relative' : '' %>">
+  <div><%= link_to comment.user.name, user_path(comment.user), class: "font-bold" %></div>
+  <div><%= comment.body %></div>
+
+  <%# nesting %>
+  <% if child %>
+    <div class="w-11 h-8 absolute -left-7.5 -top-5 border border-white rounded-md clip-bl-corner"></div>
+  <% end %>
+</div>

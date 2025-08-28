@@ -1,0 +1,6 @@
+<%= link_to post_path(post) do %>
+  <div class="w-full border border-solid border-gray-600 rounded-md p-2 hover:bg-stone-800">
+    <h3 class="text-xl font-bold"><%= post.title %></h3>
+    <p class=""><%= post.body %></p>
+  </div>
+<% end %>

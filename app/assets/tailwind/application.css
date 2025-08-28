@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .clip-bl-corner {
+    clip-path: polygon(0% 50%, 0% 100%, 50% 100%, 50% 50%);
+  }
+}
